@@ -118,6 +118,4 @@ Before deploying this publicly:
 
 Contributions are welcome! Feel free to open an issue or submit a pull request for bug fixes, new features, or UI improvements.
 
-## 📄 License
 
-No license specified yet. Consider adding one (e.g., MIT) if you plan to open this project up for reuse.
